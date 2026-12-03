@@ -17,51 +17,78 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <style>
-:root{--forest:#17382c;--forest2:#234b3a;--moss:#536c50;--gold:#c6a56a;--gold2:#e5d1a5;--cream:#f4f0e7;--paper:#fbfaf6;--ink:#20352b;--muted:#68756b;--line:rgba(31,64,48,.15);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+:root{--forest:#17382c;--forest2:#234b3a;--moss:#536c50;--gold:#c6a56a;--gold2:#e5d1a5;--cream:#f4f0e7;--paper:#fbfaf6;--ink:#20352b;--muted:#68756b;--line:rgba(31,64,48,.15);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--r:28px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}img{display:block;max-width:100%;object-fit:cover}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,calc(100% - 56px));margin:auto}.oculto{display:none!important}:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
 h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.13;letter-spacing:-.025em}h1{font-size:clamp(3rem,6.7vw,6.6rem)}h2{font-size:clamp(2.35rem,4.5vw,4.3rem);color:var(--forest);margin-bottom:20px}h3{font-size:clamp(1.55rem,2.4vw,2.25rem)}p{color:var(--muted)}.eyebrow{font:700 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--moss);display:inline-flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}.section-intro{max-width:720px;margin:0 auto 52px;text-align:center}.section-intro p{font-size:clamp(1.05rem,1.5vw,1.2rem);margin-bottom:0}.section-pad{padding:clamp(88px,10vw,148px) 0}.dark{background:var(--forest);color:var(--cream)}.dark h2,.dark h3{color:var(--cream)}.dark p{color:rgba(249,247,239,.75)}
 /* Navigation */
-header{position:absolute;top:0;left:0;right:0;z-index:50;color:white;border-bottom:1px solid rgba(255,255,255,.16)}.bar{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.marca{display:flex;align-items:center;gap:12px}.marca img{width:36px;height:36px;object-fit:contain}.marca span{font:600 15px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#f1d9a5}.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600;color:rgba(255,255,255,.88)}.navlinks a{transition:color .2s}.navlinks a:hover{color:#f1d9a5}.menu{position:relative}.btn-menu{border:1px solid rgba(241,217,165,.7);background:rgba(18,43,33,.2);color:#f1d9a5;border-radius:99px;padding:12px 24px;font-weight:700;font-size:13px;cursor:pointer}.panel{position:absolute;right:0;top:calc(100% + 12px);width:300px;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:8px;box-shadow:0 22px 60px #10281e40;z-index:80}.panel.arriba{top:auto;bottom:calc(100% + 12px);left:0;right:auto}.acceso{display:block;padding:14px 16px}.acceso:hover{background:var(--cream)}.acceso strong{display:block;color:var(--forest);font-size:14px}.acceso span{color:var(--muted);font-size:12px}.acceso.pronto{opacity:.5;pointer-events:none}.acceso.pronto strong:after{content:" · próximamente";font-weight:400}
+header{position:absolute;top:0;left:0;right:0;z-index:50;color:white;border-bottom:1px solid rgba(255,255,255,.16)}.bar{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.marca{display:flex;align-items:center;gap:12px}.marca img{width:36px;height:36px;object-fit:contain}.marca span{font:600 15px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#f1d9a5}.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600;color:rgba(255,255,255,.88)}.navlinks a{transition:color .2s}.navlinks a:hover{color:#f1d9a5}.menu{position:relative}.btn-menu{border:1px solid rgba(241,217,165,.7);background:rgba(18,43,33,.2);color:#f1d9a5;border-radius:99px;padding:12px 24px;font-weight:700;font-size:13px;cursor:pointer}.panel{position:absolute;right:0;top:calc(100% + 12px);width:300px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 22px 60px #10281e40;z-index:80}.panel.arriba{top:auto;bottom:calc(100% + 12px);left:0;right:auto}.acceso{display:block;padding:14px 16px;border-radius:12px}.acceso:hover{background:var(--cream)}.acceso strong{display:block;color:var(--forest);font-size:14px}.acceso span{color:var(--muted);font-size:12px}.acceso.pronto{opacity:.5;pointer-events:none}.acceso.pronto strong:after{content:" · próximamente";font-weight:400}
 /* Hero: full-bleed video */
-.hero{height:min(920px,100svh);min-height:680px;position:relative;display:flex;align-items:center;overflow:hidden;background:#10271e;color:white;padding:130px 0 90px}.hero-media{position:absolute;inset:0;z-index:0}.hero-media video{width:100%;height:100%;object-fit:cover;object-position:center 48%}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,29,21,.76) 0%,rgba(9,29,21,.43) 48%,rgba(9,29,21,.12) 100%),linear-gradient(0deg,rgba(9,29,21,.52),transparent 42%)}.hero-content{position:relative;z-index:1;max-width:860px}.hero .eyebrow{color:#f0d9a8}.hero h1{color:#fff;max-width:900px;margin:28px 0 24px;text-wrap:balance}.hero h1 em{color:#ead5a8;font-weight:500}.hero-copy{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.7;color:rgba(255,255,255,.88);max-width:610px;margin-bottom:34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 27px;background:#e0c48e;color:#17382c;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid #e0c48e;transition:transform .25s,background .25s,border-color .25s}.btn:hover{transform:translateY(-3px);background:#f0dbb0;border-color:#f0dbb0}.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.btn-outline:hover{background:rgba(255,255,255,.12);color:#fff}.hero-note{position:absolute;z-index:2;bottom:30px;right:max(28px,calc((100vw - 1240px)/2));font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-/* Brand intro / spacious blocks */
+.hero{height:min(920px,100svh);min-height:680px;position:relative;display:flex;align-items:center;overflow:hidden;background:#10271e;color:white;padding:130px 0 90px}.hero-media{position:absolute;inset:0;z-index:0}.hero-media video{width:100%;height:100%;object-fit:cover;object-position:center 48%}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,29,21,.76) 0%,rgba(9,29,21,.43) 48%,rgba(9,29,21,.12) 100%),linear-gradient(0deg,rgba(9,29,21,.52),transparent 42%)}.hero-content{position:relative;z-index:1;max-width:860px}.hero .eyebrow{color:#f0d9a8}.hero h1{color:#fff;max-width:900px;margin:28px 0 24px;text-wrap:balance}.hero h1 em{color:#ead5a8;font-weight:500}.hero-copy{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.7;color:rgba(255,255,255,.88);max-width:610px;margin-bottom:34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 27px;background:#e0c48e;color:#17382c;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid #e0c48e;transition:transform .25s,background .25s,border-color .25s;cursor:pointer}.btn:hover{transform:translateY(-3px);background:#f0dbb0;border-color:#f0dbb0}.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.btn-outline:hover{background:rgba(255,255,255,.12);color:#fff}.hero-note{position:absolute;z-index:2;bottom:30px;right:max(28px,calc((100vw - 1240px)/2));font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+/* Web: menú y textos del hero más hacia el borde izquierdo */
+@media(min-width:901px){
+ .wrap.wide{width:calc(100% - 2*clamp(40px,6vw,120px));max-width:none}
+ .hero .hero-content.wrap.wide{width:auto;margin:0 0 0 clamp(40px,6vw,120px)}
+ .hero-note{right:clamp(40px,6vw,120px)}
+}
+/* Esencia + filosofía (un solo bloque) */
 .intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}.intro-mark{font:italic 500 clamp(2.8rem,5vw,5.4rem)/1.05 var(--serif);color:var(--forest)}.intro-copy{max-width:650px}.intro-copy p{font-size:clamp(1.08rem,1.5vw,1.22rem);line-height:1.9}.intro-copy .eyebrow{margin-bottom:22px}
-/* Product showcase */
-.products{background:var(--cream)}.product-feature{display:grid;grid-template-columns:1.08fr .92fr;min-height:600px;background:var(--forest);color:white;overflow:hidden}.product-photo{min-height:600px;position:relative}.product-photo img{width:100%;height:100%;position:absolute;inset:0;object-position:center}.product-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10271e35,transparent 45%)}.product-copy{padding:clamp(40px,6vw,88px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.product-copy .eyebrow{color:#e7d1a4}.product-copy h3{font-size:clamp(2.5rem,4vw,4.2rem);margin:22px 0}.product-copy p{font-size:1.08rem;line-height:1.85;color:rgba(255,255,255,.76);max-width:480px}.product-copy .btn{margin-top:18px}.product-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2);width:100%;font-size:12px;color:rgba(255,255,255,.62);letter-spacing:.08em;text-transform:uppercase}.product-foot a{color:#e7d1a4;font-weight:700}
-/* Emotional needs */
-.needs{background:var(--paper)}.needs-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.need{padding:34px 24px 38px;border-right:1px solid var(--line)}.need:last-child{border:0}.need b{display:block;font:500 clamp(1.3rem,2vw,1.8rem) var(--serif);color:var(--forest);margin-bottom:12px}.need p{font-size:15px;margin:0}
-/* Paths */
-.paths{background:var(--forest);color:white}.paths .section-intro h2{color:white}.paths .section-intro p{color:rgba(255,255,255,.72)}.path-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.path-card{min-height:430px;position:relative;overflow:hidden;background:#284536;color:white;display:flex;align-items:flex-end}.path-card img{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.path-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,25,18,.9),rgba(8,25,18,.06) 75%)}.path-card:hover img{transform:scale(1.055)}.path-info{position:relative;z-index:1;padding:clamp(26px,4vw,48px);max-width:520px}.path-info .eyebrow{color:#e7d1a4}.path-info h3{font-size:clamp(2rem,3.4vw,3.2rem);margin:14px 0 10px}.path-info p{color:rgba(255,255,255,.8);max-width:390px;margin-bottom:20px}.text-link{display:inline-flex;gap:12px;align-items:center;color:#ead5a8;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.text-link:after{content:"↗";font-size:17px;transition:transform .2s}.text-link:hover:after{transform:translate(3px,-3px)}
-/* Rituals / three principles */
-.principles{background:#e9e7dc}.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.principle{border-top:1px solid rgba(31,64,48,.3);padding-top:22px}.principle img{width:100%;aspect-ratio:4/3;margin-bottom:24px}.principle h3{color:var(--forest);font-size:2.2rem;margin-bottom:10px}.principle p{font-size:16px;max-width:360px}
-/* Manual feature */
-.manual{background:var(--paper)}.manual-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9vw}.manual-images{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.manual-images img{width:100%;box-shadow:0 25px 55px #1b3a2b22}.manual-images img:last-child{margin-top:70px}.manual-copy p{font-size:1.1rem;line-height:1.9}.manual-copy .btn{margin-top:14px}
-/* Testimonials */
-.testimonios{background:var(--cream)}.testimonios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}.testimonio-card{background:white;padding:12px;box-shadow:0 12px 35px #1b3a2b0c}.testimonio-video{aspect-ratio:9/16;background:#12291f;overflow:hidden}.testimonio-video iframe{width:100%;height:100%;border:0}.leyenda{text-align:center;padding:18px 8px 8px;font:500 20px var(--serif);color:var(--forest)}.testimonios-cta{text-align:center;margin-top:38px}.testimonios-cta p{max-width:650px;margin:0 auto 22px}.desliza{display:none}
-/* People */
-.guides{background:var(--forest)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}.guide{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center}.guide img{width:180px;height:230px;object-fit:cover}.guide h3{color:#ead5a8;margin-bottom:12px}.guide p{color:rgba(255,255,255,.74);font-size:15px;margin:0}.avales{background:#fff;padding:48px 0}.avales img{width:100%}.avales .movil{display:none}
-/* FAQ and contact */
-.faq-section{background:var(--paper)}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw}.faq-intro p{font-size:1.1rem}.faq details{border-top:1px solid var(--line);padding:20px 0}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;font:500 22px var(--serif);color:var(--forest);display:flex;justify-content:space-between;gap:20px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--gold);font:400 26px var(--sans)}.faq details[open] summary:after{content:"−"}.faq details p{margin:14px 35px 0 0;font-size:15px}.contact{background:#e9e7dc;text-align:center}.contact .wrap{max-width:780px}.contact p{font-size:1.15rem;margin-bottom:28px}.esperar{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 55px}.esperar div{padding:24px;border:1px solid var(--line)}.esperar h3{font-size:24px;color:var(--forest)}.esperar p{font-size:14px;margin:0}
+.filosofia{margin-top:clamp(70px,8vw,110px);padding-top:clamp(50px,6vw,80px);border-top:1px solid var(--line)}
+.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.principle img{width:100%;aspect-ratio:4/3;margin-bottom:24px;border-radius:var(--r)}.principle h3{color:var(--forest);font-size:2.2rem;margin-bottom:10px}.principle p{font-size:16px;max-width:360px}
+/* Necesidades */
+.needs{background:var(--cream)}.needs-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.need{padding:34px 24px 38px;border-right:1px solid var(--line)}.need:last-child{border:0}.need b{display:block;font:500 clamp(1.3rem,2vw,1.8rem) var(--serif);color:var(--forest);margin-bottom:12px}.need p{font-size:15px;margin:0}
+/* Caminos */
+.paths{background:var(--forest);color:white}.paths .section-intro h2{color:white}.paths .section-intro p{color:rgba(255,255,255,.72)}.path-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.path-card{min-height:430px;position:relative;overflow:hidden;background:#284536;color:white;display:flex;align-items:flex-end;border-radius:var(--r)}.path-card img{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.path-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,25,18,.9),rgba(8,25,18,.06) 75%)}.path-card:hover img{transform:scale(1.055)}.path-info{position:relative;z-index:1;padding:clamp(26px,4vw,48px);max-width:520px}.path-info .eyebrow{color:#e7d1a4}.path-info h3{font-size:clamp(2rem,3.4vw,3.2rem);margin:14px 0 10px}.path-info p{color:rgba(255,255,255,.8);max-width:390px;margin-bottom:20px}.text-link{display:inline-flex;gap:12px;align-items:center;color:#ead5a8;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.text-link:after{content:"↗";font-size:17px;transition:transform .2s}.text-link:hover:after{transform:translate(3px,-3px)}
+/* Productos */
+.products{background:var(--paper)}.product-feature{display:grid;grid-template-columns:1.08fr .92fr;min-height:600px;background:var(--forest);color:white;overflow:hidden;border-radius:var(--r)}.product-photo{min-height:600px;position:relative}.product-photo img{width:100%;height:100%;position:absolute;inset:0;object-position:center}.product-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10271e35,transparent 45%)}.product-copy{padding:clamp(40px,6vw,88px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.product-copy .eyebrow{color:#e7d1a4}.product-copy h3{font-size:clamp(2.5rem,4vw,4.2rem);margin:22px 0}.product-copy p{font-size:1.08rem;line-height:1.85;color:rgba(255,255,255,.76);max-width:480px}.product-copy .btn{margin-top:18px}.product-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2);width:100%;font-size:12px;color:rgba(255,255,255,.62);letter-spacing:.08em;text-transform:uppercase}.product-foot a{color:#e7d1a4;font-weight:700}
+/* Encuentros: banner interactivo (lee el catálogo en vivo) */
+.encuentros{background:var(--forest2);color:#fff}.encuentros h2{color:#fff}.encuentros .section-intro p{color:rgba(255,255,255,.75)}.encuentros .eyebrow{color:#e7d1a4}
+.ev-wrap{position:relative}
+.ev-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}.ev-track::-webkit-scrollbar{display:none}
+.ev-slide{flex:0 0 100%;scroll-snap-align:start;position:relative;min-height:min(600px,78svh);border-radius:var(--r);overflow:hidden;display:flex;align-items:flex-end;background:#284536}
+.ev-slide>img{position:absolute;inset:0;width:100%;height:100%}
+.ev-slide:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,25,18,.92) 0%,rgba(8,25,18,.5) 45%,rgba(8,25,18,.05) 80%)}
+.ev-info{position:relative;z-index:1;padding:clamp(26px,5vw,64px);max-width:720px}
+.ev-info h3{font-size:clamp(2.1rem,4.4vw,4rem);color:#fff;margin:14px 0 16px}
+.ev-meta{display:flex;flex-wrap:wrap;gap:8px 26px;color:rgba(255,255,255,.88);font-size:15px;margin-bottom:16px}
+.ev-desc{color:rgba(255,255,255,.8);max-width:540px;margin-bottom:26px}
+.ev-foot{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap}
+.ev-price{font:500 1.9rem var(--serif);color:#ead5a8;line-height:1}.ev-price small{display:block;font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-top:6px}
+.ev-ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:26px}
+.ev-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background .2s}.ev-btn:hover{background:rgba(255,255,255,.14)}
+.ev-dots{display:flex;gap:9px}.ev-dots button{width:10px;height:10px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer;transition:width .25s,background .25s}.ev-dots button.on{width:30px;background:#e0c48e}
+.ev-vacio{display:grid;grid-template-columns:1.05fr .95fr;background:var(--forest);border-radius:var(--r);overflow:hidden;min-height:520px}
+.ev-vacio-foto{position:relative;min-height:380px}.ev-vacio-foto img{position:absolute;inset:0;width:100%;height:100%}
+.ev-vacio-txt{padding:clamp(34px,6vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.ev-vacio-txt h3{font-size:clamp(2.1rem,3.6vw,3.4rem);color:#fff;margin:20px 0 16px}.ev-vacio-txt p{color:rgba(255,255,255,.78);max-width:460px;font-size:1.06rem;line-height:1.85;margin-bottom:26px}
+/* Manual */
+.manual{background:var(--paper)}.manual-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9vw}.manual-images{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.manual-images img{width:100%;box-shadow:0 25px 55px #1b3a2b22;border-radius:var(--r)}.manual-images img:last-child{margin-top:70px}.manual-copy p{font-size:1.1rem;line-height:1.9}.manual-copy .btn{margin-top:14px}
+/* Testimonios */
+.testimonios{background:var(--cream)}.testimonios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}.testimonio-card{background:white;padding:12px;box-shadow:0 12px 35px #1b3a2b0c;border-radius:var(--r)}.testimonio-video{aspect-ratio:9/16;background:#12291f;overflow:hidden;border-radius:calc(var(--r) - 10px)}.testimonio-video iframe{width:100%;height:100%;border:0}.leyenda{text-align:center;padding:18px 8px 8px;font:500 20px var(--serif);color:var(--forest)}.testimonios-cta{text-align:center;margin-top:38px}.testimonios-cta p{max-width:650px;margin:0 auto 22px}.desliza{display:none}
+/* Personas */
+.guides{background:var(--forest)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}.guide{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center}.guide img{width:180px;height:230px;object-fit:cover;border-radius:var(--r)}.guide h3{color:#ead5a8;margin-bottom:12px}.guide p{color:rgba(255,255,255,.74);font-size:15px;margin:0}.avales{background:#fff;padding:48px 0}.avales img{width:100%}.avales .movil{display:none}
+/* FAQ y contacto */
+.faq-section{background:var(--paper)}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw}.faq-intro p{font-size:1.1rem}.faq details{border-top:1px solid var(--line);padding:20px 0}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;font:500 22px var(--serif);color:var(--forest);display:flex;justify-content:space-between;gap:20px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--gold);font:400 26px var(--sans)}.faq details[open] summary:after{content:"−"}.faq details p{margin:14px 35px 0 0;font-size:15px}.contact{background:#e9e7dc;text-align:center}.contact .wrap{max-width:780px}.contact p{font-size:1.15rem;margin-bottom:28px}.esperar{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 55px}.esperar div{padding:24px;border:1px solid var(--line);border-radius:20px}.esperar h3{font-size:24px;color:var(--forest)}.esperar p{font-size:14px;margin:0}
 footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.footer-nav{display:flex;gap:22px;flex-wrap:wrap}.footer-nav a:hover{color:#ead5a8}.btn-equipo{font-size:12px;padding:10px 16px}.legal{max-width:800px;margin:24px 0 0;color:rgba(255,255,255,.48);font-size:12px}
 /* Scroll reveal */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}
-@media(max-width:900px){.navlinks{display:none}.intro-grid,.manual-grid,.faq-layout{grid-template-columns:1fr;gap:35px}.product-feature{grid-template-columns:1fr}.product-photo{min-height:480px}.product-copy{padding:48px}.needs-grid{grid-template-columns:repeat(2,1fr)}.need:nth-child(2){border-right:0}.need:nth-child(-n+2){border-bottom:1px solid var(--line)}.guide{grid-template-columns:140px 1fr}.guide img{width:140px;height:190px}.guide-grid{gap:40px}.path-card{min-height:380px}}
-@media(max-width:650px){.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.manual-images{gap:12px}.manual-images img:last-child{margin-top:35px}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:38px}.guide{grid-template-columns:112px 1fr;gap:18px}.guide img{width:112px;height:150px}.guide p{font-size:13px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}}
+@media(max-width:900px){.navlinks{display:none}.intro-grid,.manual-grid,.faq-layout{grid-template-columns:1fr;gap:35px}.product-feature{grid-template-columns:1fr}.product-photo{min-height:480px}.product-copy{padding:48px}.needs-grid{grid-template-columns:repeat(2,1fr)}.need:nth-child(2){border-right:0}.need:nth-child(-n+2){border-bottom:1px solid var(--line)}.guide{grid-template-columns:140px 1fr}.guide img{width:140px;height:190px}.guide-grid{gap:40px}.path-card{min-height:380px}.ev-vacio{grid-template-columns:1fr}.ev-vacio-foto{min-height:340px}}
+@media(max-width:650px){:root{--r:22px}.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.manual-images{gap:12px}.manual-images img:last-child{margin-top:35px}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:38px}.guide{grid-template-columns:112px 1fr;gap:18px}.guide img{width:112px;height:150px}.guide p{font-size:13px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}.ev-slide{min-height:560px}.ev-info{padding:26px 22px}.ev-vacio-txt{padding:32px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
 <header>
- <div class="wrap bar">
+ <div class="wrap wide bar">
   <a class="marca" href="/"><img data-img="2026/03/cropped-cropped-solo-logo-WEB2.png" alt=""><span>Naturaleza Abierta</span></a>
-  <nav class="navlinks" aria-label="Navegación principal"><a href="#esencia">Nuestra esencia</a><a href="#productos">Productos</a><a href="#caminos">Experiencias</a><a href="#guias">Quiénes somos</a></nav>
+  <nav class="navlinks" aria-label="Navegación principal"><a href="#esencia">Nuestra esencia</a><a href="#productos">Productos</a><a href="#encuentros">Encuentros</a><a href="#guias">Quiénes somos</a></nav>
   <div class="menu"><button class="btn-menu" id="btnIngresar" aria-expanded="false" aria-controls="panelIngresar">Ingresar</button><div class="panel oculto" id="panelIngresar" role="menu"></div></div>
  </div>
 </header>
 <main>
+ <!-- 1. HERO -->
  <section class="hero">
   <div class="hero-media"><video autoplay muted loop playsinline preload="metadata" poster="assets/naturaleza-abierta-poster.jpg" aria-label="Paisajes naturales, cacao y personas reconectando con la naturaleza"><source src="assets/naturaleza-abierta-hero.mp4" type="video/mp4"></video></div>
-  <div class="wrap hero-content">
+  <div class="wrap wide hero-content">
    <span class="eyebrow">Naturaleza Abierta · Venezuela</span>
    <h1>Vuelve a conectar<br>con <em>lo esencial.</em></h1>
    <p class="hero-copy">Un espacio para respirar, sentir y reencontrarte contigo. Explora herramientas naturales, acompañamiento humano y experiencias que te acercan a la naturaleza.</p>
@@ -70,23 +97,25 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   <div class="hero-note">Respira · Siente · Sonríe</div>
  </section>
 
+ <!-- 2. ESENCIA + FILOSOFÍA (fusionadas) -->
  <section class="section-pad" id="esencia">
-  <div class="wrap intro-grid reveal">
-   <div><span class="eyebrow">Una invitación a volver a ti</span><div class="intro-mark">La naturaleza<br>también vive<br><em>dentro de ti.</em></div></div>
-   <div class="intro-copy"><h2>Un camino de bienestar, <em>con raíces.</em></h2><p>Naturaleza Abierta nace del encuentro entre la sabiduría de la naturaleza, las prácticas ancestrales y el acompañamiento humano. Creamos espacios y herramientas para que cada persona explore nuevas formas de cuidarse, escucharse y reconectar con lo que le hace bien.</p><p>Sin prisa, sin fórmulas únicas. Cada camino comienza donde estás.</p></div>
-  </div>
- </section>
-
- <section class="section-pad products" id="productos">
   <div class="wrap">
-   <div class="section-intro reveal"><span class="eyebrow">La naturaleza en tus rituales</span><h2>Herramientas para acompañar <em>tu bienestar.</em></h2><p>Una selección de productos y recursos creados para integrar pequeños momentos de cuidado y conexión en tu día a día.</p></div>
-   <div class="product-feature reveal">
-    <div class="product-photo"><img data-img="2026/03/recreame_esta_imagen_202603240904.jpg" alt="Selección de herramientas botánicas y productos naturales de Naturaleza Abierta" loading="lazy"></div>
-    <div class="product-copy"><span class="eyebrow">Explora nuestra colección</span><h3>Pequeños rituales.<br><em>Grandes momentos.</em></h3><p>Conoce nuestras herramientas botánicas, preparaciones y productos naturales. Encuentra aquello que puede acompañar tu propio proceso de bienestar.</p><a class="btn" data-link="catalogo" href="#">Explorar el catálogo</a><div class="product-foot"><span>Productos · Botánica · Bienestar</span><a data-link="catalogo" href="#">Ver colección completa ↗</a></div></div>
+   <div class="intro-grid reveal">
+    <div><span class="eyebrow">Una invitación a volver a ti</span><div class="intro-mark">La naturaleza<br>también vive<br><em>dentro de ti.</em></div></div>
+    <div class="intro-copy"><h2>Un camino de bienestar, <em>con raíces.</em></h2><p>Naturaleza Abierta nace del encuentro entre la sabiduría de la naturaleza, las prácticas ancestrales y el acompañamiento humano. Creamos espacios y herramientas para que cada persona explore nuevas formas de cuidarse, escucharse y reconectar con lo que le hace bien.</p><p>Sin prisa, sin fórmulas únicas. Cada camino comienza donde estás.</p></div>
+   </div>
+   <div class="filosofia">
+    <div class="section-intro reveal"><span class="eyebrow">Nuestra filosofía</span><h2>Respirar. Sentir. <em>Sonreír.</em></h2><p>Tres gestos sencillos que nos recuerdan que siempre podemos volver al presente.</p></div>
+    <div class="principle-grid">
+     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232209.jpg" alt="Respirar en la naturaleza" loading="lazy"><h3>Respirar</h3><p>Hacer una pausa, tomar aire y darle al cuerpo un instante de tranquilidad.</p></article>
+     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232214.jpg" alt="Conectar con las sensaciones" loading="lazy"><h3>Sentir</h3><p>Escuchar lo que ocurre dentro de nosotros y abrir espacio a nuestras emociones.</p></article>
+     <article class="principle reveal"><img data-img="2026/03/en_primer_persona__202603232215.jpg" alt="Sonreír y disfrutar" loading="lazy"><h3>Sonreír</h3><p>Reconocer los pequeños momentos que nos acercan a la alegría y a la conexión.</p></article>
+    </div>
    </div>
   </div>
  </section>
 
+ <!-- 3. NECESIDADES -->
  <section class="section-pad needs">
   <div class="wrap">
    <div class="section-intro reveal"><span class="eyebrow">Un espacio para escucharte</span><h2>Quizás hoy necesitas <em>hacer una pausa.</em></h2><p>A veces el primer paso es reconocer lo que estamos viviendo y permitirnos buscar nuevas herramientas.</p></div>
@@ -100,6 +129,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   </div>
  </section>
 
+ <!-- 4. CAMINOS -->
  <section class="section-pad dark paths" id="caminos">
   <div class="wrap">
    <div class="section-intro reveal"><span class="eyebrow">Encuentra tu propio camino</span><h2>Formas de <em>reconectar.</em></h2><p>Explora el espacio que mejor se acerque a lo que estás buscando en este momento.</p></div>
@@ -107,23 +137,47 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
     <a class="path-card reveal" data-link="catalogo" href="#"><img data-img="2026/03/recreame_esta_imagen_202603240904.jpg" alt="Herramientas botánicas" loading="lazy"><div class="path-info"><span class="eyebrow">01 · Productos</span><h3>Herramientas botánicas</h3><p>Productos naturales para acompañar tus momentos de cuidado y bienestar.</p><span class="text-link">Ver productos</span></div></a>
     <a class="path-card reveal" data-wa="Hola, quiero información sobre las formaciones y cursos de Naturaleza Abierta" href="#" target="_blank" rel="noopener"><img data-img="2026/03/Sun_forming_smile_202603240823.jpeg" alt="Cursos y formaciones" loading="lazy"><div class="path-info"><span class="eyebrow">02 · Aprendizaje</span><h3>Cursos y formaciones</h3><p>Aprende prácticas y herramientas para cultivar tu bienestar a tu ritmo.</p><span class="text-link">Pedir información</span></div></a>
     <a class="path-card reveal" data-wa="Hola, quiero reservar una consulta o terapia en Naturaleza Abierta" href="#" target="_blank" rel="noopener"><img data-img="2026/03/Person_with_laptop_202603240838.jpeg" alt="Consultas y terapias" loading="lazy"><div class="path-info"><span class="eyebrow">03 · Acompañamiento</span><h3>Consultas y terapias</h3><p>Sesiones personalizadas y espacios de escucha para acompañarte.</p><span class="text-link">Reservar sesión</span></div></a>
-    <a class="path-card reveal" data-link="catalogo" href="#"><img data-img="2026/03/People_meditating_on_202603240839.jpeg" alt="Retiros y experiencias" loading="lazy"><div class="path-info"><span class="eyebrow">04 · Naturaleza</span><h3>Retiros y experiencias</h3><p>Encuentros presenciales para desconectar de la rutina y reconectar con lo esencial.</p><span class="text-link">Ver próximos encuentros</span></div></a>
+    <a class="path-card reveal" href="#encuentros"><img data-img="2026/03/People_meditating_on_202603240839.jpeg" alt="Retiros y experiencias" loading="lazy"><div class="path-info"><span class="eyebrow">04 · Naturaleza</span><h3>Retiros y experiencias</h3><p>Encuentros presenciales para desconectar de la rutina y reconectar con lo esencial.</p><span class="text-link">Ver próximos encuentros</span></div></a>
    </div>
-   <div class="proximas oculto" id="proximas" style="margin-top:34px;padding:22px;border:1px solid rgba(229,209,165,.35);color:#fff;text-align:center"></div>
   </div>
  </section>
 
- <section class="section-pad principles">
+ <!-- 5. PRODUCTOS -->
+ <section class="section-pad products" id="productos">
   <div class="wrap">
-   <div class="section-intro reveal"><span class="eyebrow">Nuestra filosofía</span><h2>Respirar. Sentir. <em>Sonreír.</em></h2><p>Tres gestos sencillos que nos recuerdan que siempre podemos volver al presente.</p></div>
-   <div class="principle-grid">
-    <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232209.jpg" alt="Respirar en la naturaleza" loading="lazy"><h3>Respirar</h3><p>Hacer una pausa, tomar aire y darle al cuerpo un instante de tranquilidad.</p></article>
-    <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232214.jpg" alt="Conectar con las sensaciones" loading="lazy"><h3>Sentir</h3><p>Escuchar lo que ocurre dentro de nosotros y abrir espacio a nuestras emociones.</p></article>
-    <article class="principle reveal"><img data-img="2026/03/en_primer_persona__202603232215.jpg" alt="Sonreír y disfrutar" loading="lazy"><h3>Sonreír</h3><p>Reconocer los pequeños momentos que nos acercan a la alegría y a la conexión.</p></article>
+   <div class="section-intro reveal"><span class="eyebrow">La naturaleza en tus rituales</span><h2>Herramientas para acompañar <em>tu bienestar.</em></h2><p>Una selección de productos y recursos creados para integrar pequeños momentos de cuidado y conexión en tu día a día.</p></div>
+   <div class="product-feature reveal">
+    <div class="product-photo"><img data-img="2026/03/recreame_esta_imagen_202603240904.jpg" alt="Selección de herramientas botánicas y productos naturales de Naturaleza Abierta" loading="lazy"></div>
+    <div class="product-copy"><span class="eyebrow">Explora nuestra colección</span><h3>Pequeños rituales.<br><em>Grandes momentos.</em></h3><p>Conoce nuestras herramientas botánicas, preparaciones y productos naturales. Encuentra aquello que puede acompañar tu propio proceso de bienestar.</p><a class="btn" data-link="catalogo" href="#">Explorar el catálogo</a><div class="product-foot"><span>Productos · Botánica · Bienestar</span><a data-link="catalogo" href="#">Ver colección completa ↗</a></div></div>
    </div>
   </div>
  </section>
 
+ <!-- 6. ENCUENTROS: banner interactivo conectado al catálogo -->
+ <section class="section-pad encuentros" id="encuentros">
+  <div class="wrap">
+   <div class="section-intro reveal oculto" id="evIntro"><span class="eyebrow">Encuentros en la naturaleza</span><h2>Próximas <em>experiencias.</em></h2><p>Fechas abiertas ahora mismo. Elige la que más te llame y aparta tu cupo.</p></div>
+
+   <!-- Con eventos publicados: se llena solo desde el catálogo -->
+   <div class="ev-wrap oculto" id="evCarrusel">
+    <div class="ev-track" id="evTrack" tabindex="0" aria-label="Próximas experiencias"></div>
+    <div class="ev-ctrl" id="evCtrl"><button class="ev-btn" id="evPrev" aria-label="Anterior">←</button><div class="ev-dots" id="evDots"></div><button class="ev-btn" id="evNext" aria-label="Siguiente">→</button></div>
+   </div>
+
+   <!-- Sin eventos publicados: mensaje fijo (edita foto y textos aquí) -->
+   <div class="ev-vacio reveal" id="evVacio">
+    <div class="ev-vacio-foto"><img data-img="2026/03/People_meditating_on_202603240839.jpeg" alt="Encuentro en la naturaleza" loading="lazy"></div>
+    <div class="ev-vacio-txt">
+     <span class="eyebrow">Encuentros en la naturaleza</span>
+     <h3>Actividades de alta conexión con la naturaleza</h3>
+     <p>Estamos preparando nuevos encuentros al aire libre para respirar, sentir y compartir en comunidad. Escríbenos y te avisamos cuando abramos las próximas fechas.</p>
+     <a class="btn" data-wa="Hola, quiero que me avisen de las próximas experiencias de Naturaleza Abierta" href="#" target="_blank" rel="noopener">Avísame de nuevas fechas</a>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- 7. MANUAL -->
  <section class="section-pad manual">
   <div class="wrap manual-grid reveal">
    <div class="manual-images"><img data-img="2026/03/librito.jpg" alt="Manual Respirar, Sentir y Sonreír" loading="lazy"><img data-img="2026/03/libro4-scaled.png" alt="Manual de bienestar Respirar, Sentir y Sonreír" loading="lazy"></div>
@@ -131,6 +185,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   </div>
  </section>
 
+ <!-- 8. TESTIMONIOS -->
  <section class="section-pad testimonios" id="testimonios">
   <div class="wrap"><div class="section-intro reveal"><span class="eyebrow">Voces de nuestra comunidad</span><h2>Historias que merecen <em>ser escuchadas.</em></h2><p>Conoce algunas experiencias de personas que han compartido parte de su camino con Naturaleza Abierta.</p></div>
    <div class="testimonios-grid" id="gridTestimonios"></div><p class="desliza">Desliza para conocer más experiencias →</p>
@@ -138,6 +193,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   </div>
  </section>
 
+ <!-- 9. GUÍAS -->
  <section class="section-pad dark guides" id="guias">
   <div class="wrap"><div class="section-intro reveal"><span class="eyebrow">Acompañamiento humano</span><h2>Personas detrás de <em>este camino.</em></h2><p>Un espacio guiado desde la experiencia, la escucha y el respeto por los procesos individuales.</p></div>
    <div class="guide-grid">
@@ -147,8 +203,10 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   </div>
  </section>
 
+ <!-- 10. AVALES -->
  <div class="avales"><div class="wrap"><img class="escritorio" data-img="2026/03/logos1.png" alt="Avales y reconocimientos" loading="lazy"><img class="movil" data-img="2026/04/logospara-tel.png" alt="Avales y reconocimientos" loading="lazy"></div></div>
 
+ <!-- 11. QUÉ ESPERAR + PREGUNTAS -->
  <section class="section-pad faq-section" id="preguntas">
   <div class="wrap">
    <div class="esperar reveal"><div><h3>Unos 50 minutos</h3><p>Cada sesión dura aproximadamente 50 minutos, solo para ti.</p></div><div><h3>Se reserva antes</h3><p>Escríbenos por WhatsApp y te ayudamos a apartar tu espacio.</p></div><div><h3>A tu ritmo</h3><p>Puedes comenzar por el capítulo gratis o por una conversación de orientación.</p></div></div>
@@ -160,6 +218,8 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
    </div></div>
   </div>
  </section>
+
+ <!-- 12. CONTACTO -->
  <section class="section-pad contact"><div class="wrap reveal"><span class="eyebrow">Conversemos</span><h2>Tu camino puede empezar <em>con una conversación.</em></h2><p>Cuéntanos qué estás buscando y te orientaremos hacia el espacio de Naturaleza Abierta que puede acompañarte.</p><a class="btn" data-wa="Hola, quiero que me orienten en Naturaleza Abierta" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a></div></section>
 </main>
 <footer><div class="wrap"><div class="footer-row"><nav class="footer-nav" aria-label="Enlaces"><a data-link="catalogo" href="#">Catálogo</a><a data-link="referidos" href="#">Programa de referidos</a><a data-link="distribuidores" href="#">Distribuidores</a><a data-link="pagos" href="#">Métodos de pago</a></nav><div class="menu"><button class="btn-menu btn-equipo" id="btnEquipo" aria-expanded="false" aria-controls="panelEquipo">Acceso equipo</button><div class="panel arriba oculto" id="panelEquipo" role="menu"></div></div></div><p class="legal">© <span id="anio"></span> Naturaleza Abierta. Los contenidos y acompañamientos son de bienestar y no reemplazan el diagnóstico ni el tratamiento médico o psicológico.</p></div></footer>
@@ -172,15 +232,18 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
      (ej. "imagenes/") y copia los archivos con el mismo nombre.
    - Distribuidores: pon distribuidoresActivo en true para encender el botón.
    - Nombres de los testimonios: se editan en el archivo testimonios.js
+   - Foto de respaldo de los encuentros (si un evento no tiene imagen): fotoEvento
    ========================================================== */
 const CONFIG = {
   imgBase: "https://www.naturalezaabierta.com/wp-content/uploads/",
+  fotoEvento: "2026/03/People_meditating_on_202603240839.jpeg",
   distribuidoresActivo: false,
   whatsapp: "584221482602",
   enlaces: {
     manual:         "https://www.naturalezaabierta.com/respirar-sentir-y-sonreir-naturaleza-abierta-nv/",
     capituloGratis: "https://www.naturalezaabierta.com/respirar-sentir-y-sonreir-naturaleza-abierta-nv/",   // pon aquí el enlace del formulario del capítulo gratis
     catalogo:       "https://catalogo.naturalezaabierta.com",
+    experiencia:    "https://catalogo.naturalezaabierta.com/experiencia.html",
     referidos:      "https://referidos.naturalezaabierta.com",
     distribuidores: "https://distribuidores.naturalezaabierta.com",
     pagos:          "https://pagos.naturalezaabierta.com",
@@ -235,7 +298,10 @@ function cerrarMenus(){
 document.addEventListener('click', cerrarMenus);
 document.addEventListener('keydown', e => { if(e.key === 'Escape') cerrarMenus(); });
 
-/* ---------- Próximas experiencias (en vivo desde Supabase; si no hay o falla, se oculta) ---------- */
+/* ---------- Encuentros: banner que se llena solo con los eventos del catálogo ----------
+   - Sin eventos publicados (o si falla la carga): se queda el mensaje fijo con foto.
+   - Con eventos: un slide grande por evento (foto, nombre, lugar, fecha, cupos, precio)
+     y el botón Reservar abre ese evento en el catálogo. */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 (async () => {
   try{
@@ -244,37 +310,73 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
     });
     if(!res.ok) return;
     const d = await res.json();
-    const ev = (d.eventos || []).filter(e => e.nombre && String(e.estado ?? '').toLowerCase().trim() === 'disponible');
+    const ev = (d.eventos || []).filter(e => e.id && e.nombre && String(e.estado ?? '').toLowerCase().trim() === 'disponible');
     if(!ev.length) return;
-    const e = ev[0];
-    const cuando = [e.ciudad_estado, [e.fecha, e.hora].filter(Boolean).join(' · ')].filter(Boolean).join(': ');
-    const caja = document.getElementById('proximas');
-    caja.innerHTML = `Próxima experiencia: <b>${esc(e.nombre)}</b>${cuando ? ` · ${esc(cuando)}` : ''}${ev.length > 1 ? ` y ${ev.length - 1} más` : ''}. <a href="${CONFIG.enlaces.catalogo}">Ver fechas y reservar</a>`;
-    caja.classList.remove('oculto');
-  }catch(_){ /* sin datos: la franja se queda oculta */ }
-})();
 
-/* ---------- Titular que se escribe: respirar · sentir · sonreír ---------- */
-(() => {
-  const el = document.getElementById('escribe');
-  if(!el) return;
-  const palabras = ['respirar','sentir','sonreír'];
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    el.textContent = 'respirar';
-    document.querySelector('.cursor')?.remove();
-    return;
-  }
-  let p = 0, i = 0, borrando = false;
-  const paso = () => {
-    const w = palabras[p];
-    el.textContent = w.slice(0, i);
-    let espera = borrando ? 55 : 110;
-    if(!borrando && i === w.length){ borrando = true; espera = 1600; }
-    else if(borrando && i === 0){ borrando = false; p = (p + 1) % palabras.length; espera = 450; }
-    else i += borrando ? -1 : 1;
-    setTimeout(paso, espera);
-  };
-  paso();
+    const resumen = t => { t = String(t ?? '').replace(/\s+/g,' ').trim(); return t.length > 170 ? t.slice(0,167).replace(/\s+\S*$/,'') + '…' : t; };
+    const precio = e => {
+      const n = Number(e.precio); if(!isFinite(n) || n <= 0) return '';
+      const m = String(e.moneda || 'USD').toUpperCase();
+      return (m === 'USD' ? '$' : m + ' ') + (Number.isInteger(n) ? n : n.toFixed(2));
+    };
+    const foto = e => {
+      const u = String(e.imagen_url || '').trim();
+      return /^https?:\/\//i.test(u) ? u : CONFIG.imgBase + CONFIG.fotoEvento;
+    };
+
+    const track = document.getElementById('evTrack');
+    track.innerHTML = ev.map((e,i) => {
+      const cuando = [e.fecha, e.hora ? 'Encuentro ' + e.hora : ''].filter(Boolean).join(' · ');
+      const cupos = Number(e.cupos_disponibles);
+      const url = `${CONFIG.enlaces.experiencia}?id=${encodeURIComponent(e.id)}`;
+      const p = precio(e);
+      return `<article class="ev-slide" aria-label="Experiencia ${i+1} de ${ev.length}">
+        <img src="${esc(foto(e))}" alt="${esc(e.nombre)}" ${i ? 'loading="lazy"' : ''}>
+        <div class="ev-info">
+          <span class="eyebrow">${esc(e.categoria || 'Experiencia')}</span>
+          <h3>${esc(e.nombre)}</h3>
+          <div class="ev-meta">
+            ${e.ciudad_estado ? `<span>📍 ${esc(e.ciudad_estado)}</span>` : ''}
+            ${cuando ? `<span>📅 ${esc(cuando)}</span>` : ''}
+            ${cupos > 0 ? `<span>👥 ${cupos === 1 ? 'Queda 1 cupo' : 'Quedan ' + cupos + ' cupos'}</span>` : ''}
+          </div>
+          ${e.descripcion ? `<p class="ev-desc">${esc(resumen(e.descripcion))}</p>` : ''}
+          <div class="ev-foot">
+            ${p ? `<div class="ev-price">${esc(p)}<small>por persona</small></div>` : ''}
+            <a class="btn" href="${esc(url)}">Reservar</a>
+          </div>
+        </div>
+      </article>`;
+    }).join('');
+
+    document.getElementById('evIntro').classList.remove('oculto');
+    document.getElementById('evCarrusel').classList.remove('oculto');
+    document.getElementById('evVacio').classList.add('oculto');
+    document.getElementById('evIntro').classList.add('visible');
+
+    /* Controles: flechas, puntos y avance automático */
+    const slides = [...track.children], n = slides.length;
+    const dots = document.getElementById('evDots');
+    if(n < 2){ document.getElementById('evCtrl').classList.add('oculto'); return; }
+    dots.innerHTML = slides.map((_,i) => `<button aria-label="Ir a la experiencia ${i+1}"></button>`).join('');
+    const paso = () => slides[0].offsetWidth + (parseFloat(getComputedStyle(track).columnGap) || 0);
+    const actual = () => Math.min(n-1, Math.max(0, Math.round(track.scrollLeft / paso())));
+    const ir = i => track.scrollTo({left: ((i % n) + n) % n * paso(), behavior:'smooth'});
+    const marcar = () => [...dots.children].forEach((b,i) => b.classList.toggle('on', i === actual()));
+    [...dots.children].forEach((b,i) => b.addEventListener('click', () => ir(i)));
+    document.getElementById('evPrev').addEventListener('click', () => ir(actual() - 1));
+    document.getElementById('evNext').addEventListener('click', () => ir(actual() + 1));
+    track.addEventListener('scroll', marcar, {passive:true});
+    track.addEventListener('keydown', e => { if(e.key === 'ArrowRight') ir(actual()+1); if(e.key === 'ArrowLeft') ir(actual()-1); });
+    marcar();
+
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      let pausa = false;
+      ['mouseenter','focusin','touchstart'].forEach(t => track.addEventListener(t, () => pausa = true, {passive:true}));
+      ['mouseleave','focusout'].forEach(t => track.addEventListener(t, () => pausa = false));
+      setInterval(() => { if(!pausa && !document.hidden) ir(actual() + 1); }, 6500);
+    }
+  }catch(_){ /* sin datos: queda el mensaje fijo */ }
 })();
 
 /* Reveal on scroll: ligero y respetuoso con accesibilidad */
