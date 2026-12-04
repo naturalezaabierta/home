@@ -33,7 +33,10 @@ header{position:absolute;top:0;left:0;right:0;z-index:50;color:white;border-bott
 /* Esencia + filosofía (un solo bloque) */
 .intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}.intro-mark{font:italic 500 clamp(2.8rem,5vw,5.4rem)/1.05 var(--serif);color:var(--forest)}.intro-copy{max-width:650px}.intro-copy p{font-size:clamp(1.08rem,1.5vw,1.22rem);line-height:1.9}.intro-copy .eyebrow{margin-bottom:22px}
 .filosofia{margin-top:clamp(70px,8vw,110px);padding-top:clamp(50px,6vw,80px);border-top:1px solid var(--line)}
-.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.principle img{width:100%;aspect-ratio:4/3;margin-bottom:24px;border-radius:var(--r)}.principle h3{color:var(--forest);font-size:2.2rem;margin-bottom:10px}.principle p{font-size:16px;max-width:360px}
+.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.principle img{width:100%;aspect-ratio:4/3;margin-bottom:24px;border-radius:var(--r)}.principle h3{color:var(--forest);font-size:2.2rem;margin-bottom:10px}.principle p{font-size:17px;line-height:1.8;max-width:440px}
+/* Enlaces en pausa (se encienden desde CONFIG) */
+.path-card.pronto{cursor:default}.path-card.pronto:hover img{transform:none}.path-card.pronto img{filter:saturate(.55) brightness(.85)}.path-card.pronto .text-link{color:rgba(255,255,255,.72)}.path-card.pronto .text-link:after{content:none}
+.btn.pronto{background:transparent;color:var(--moss);border-color:rgba(31,64,48,.3);cursor:default}.btn.pronto:hover{transform:none;background:transparent;border-color:rgba(31,64,48,.3)}
 /* Necesidades */
 .needs{background:var(--cream)}.needs-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.need{padding:34px 24px 38px;border-right:1px solid var(--line)}.need:last-child{border:0}.need b{display:block;font:500 clamp(1.3rem,2vw,1.8rem) var(--serif);color:var(--forest);margin-bottom:12px}.need p{font-size:15px;margin:0}
 /* Caminos */
@@ -61,7 +64,7 @@ header{position:absolute;top:0;left:0;right:0;z-index:50;color:white;border-bott
 .ev-vacio-txt{padding:clamp(34px,6vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .ev-vacio-txt h3{font-size:clamp(2.1rem,3.6vw,3.4rem);color:#fff;margin:20px 0 16px}.ev-vacio-txt p{color:rgba(255,255,255,.78);max-width:460px;font-size:1.06rem;line-height:1.85;margin-bottom:26px}
 /* Manual */
-.manual{background:var(--paper)}.manual-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9vw}.manual-images{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.manual-images img{width:100%;box-shadow:0 25px 55px #1b3a2b22;border-radius:var(--r)}.manual-images img:last-child{margin-top:70px}.manual-copy p{font-size:1.1rem;line-height:1.9}.manual-copy .btn{margin-top:14px}
+.manual{background:var(--paper)}.manual-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9vw}.manual-foto{max-width:560px}.manual-foto img{width:100%;height:auto;box-shadow:0 25px 55px #1b3a2b22;border-radius:var(--r)}.manual-copy p{font-size:1.1rem;line-height:1.9}.manual-copy .btn{margin-top:14px}
 /* Testimonios */
 .testimonios{background:var(--cream)}.testimonios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}.testimonio-card{background:white;padding:12px;box-shadow:0 12px 35px #1b3a2b0c;border-radius:var(--r)}.testimonio-video{aspect-ratio:9/16;background:#12291f;overflow:hidden;border-radius:calc(var(--r) - 10px)}.testimonio-video iframe{width:100%;height:100%;border:0}.leyenda{text-align:center;padding:18px 8px 8px;font:500 20px var(--serif);color:var(--forest)}.testimonios-cta{text-align:center;margin-top:38px}.testimonios-cta p{max-width:650px;margin:0 auto 22px}.desliza{display:none}
 /* Personas */
@@ -74,7 +77,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
 @media(max-width:900px){.navlinks{display:none}.intro-grid,.manual-grid,.faq-layout{grid-template-columns:1fr;gap:35px}.product-feature{grid-template-columns:1fr}.product-photo{min-height:480px}.product-copy{padding:48px}.needs-grid{grid-template-columns:repeat(2,1fr)}.need:nth-child(2){border-right:0}.need:nth-child(-n+2){border-bottom:1px solid var(--line)}.guide-grid{gap:28px}.path-card{min-height:380px}.ev-vacio{grid-template-columns:1fr}.ev-vacio-foto{min-height:340px}
  /* Banner de encuentros en tablet y celular: foto completa arriba, texto abajo sobre fondo sólido (así nunca se monta sobre las letras del flyer) */
  .ev-track{align-items:flex-start}.ev-slide{flex-direction:column;align-items:stretch;min-height:0;background:var(--forest)}.ev-slide>img{position:static;width:100%;height:auto}.ev-slide:after{display:none}.ev-info{padding:28px 24px 34px;max-width:none}}
-@media(max-width:650px){:root{--r:22px}.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.manual-images{gap:12px}.manual-images img:last-child{margin-top:35px}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:48px}.guide{gap:22px}.guide img{aspect-ratio:4/5}.guide p{font-size:15px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}.ev-info{padding:24px 22px 30px}.ev-vacio-txt{padding:32px 24px}}
+@media(max-width:650px){:root{--r:22px}.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:48px}.guide{gap:22px}.guide img{aspect-ratio:4/5}.guide p{font-size:15px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}.ev-info{padding:24px 22px 30px}.ev-vacio-txt{padding:32px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -109,9 +112,9 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
    <div class="filosofia">
     <div class="section-intro reveal"><span class="eyebrow">Nuestra filosofía</span><h2>Respirar. Sentir. <em>Sonreír.</em></h2><p>Tres gestos sencillos que nos recuerdan que siempre podemos volver al presente.</p></div>
     <div class="principle-grid">
-     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232209.jpg" alt="Respirar en la naturaleza" loading="lazy"><h3>Respirar</h3><p>Hacer una pausa, tomar aire y darle al cuerpo un instante de tranquilidad.</p></article>
-     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232214.jpg" alt="Conectar con las sensaciones" loading="lazy"><h3>Sentir</h3><p>Escuchar lo que ocurre dentro de nosotros y abrir espacio a nuestras emociones.</p></article>
-     <article class="principle reveal"><img data-img="2026/03/en_primer_persona__202603232215.jpg" alt="Sonreír y disfrutar" loading="lazy"><h3>Sonreír</h3><p>Reconocer los pequeños momentos que nos acercan a la alegría y a la conexión.</p></article>
+     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232209.jpg" alt="Respirar en la naturaleza" loading="lazy"><h3>Respirar</h3><p>Hacer una pausa, tomar aire y darle al cuerpo un instante de tranquilidad. A veces bastan unas pocas respiraciones conscientes para soltar la prisa del día y volver al presente.</p></article>
+     <article class="principle reveal"><img data-img="2026/03/que_se_vea_202603232214.jpg" alt="Conectar con las sensaciones" loading="lazy"><h3>Sentir</h3><p>Escuchar lo que ocurre dentro de nosotros y abrir espacio a nuestras emociones. Sin juzgarlas ni apurarlas: reconocer lo que hay hoy en ti es el primer paso para cuidarte.</p></article>
+     <article class="principle reveal"><img data-img="2026/03/en_primer_persona__202603232215.jpg" alt="Sonreír y disfrutar" loading="lazy"><h3>Sonreír</h3><p>Reconocer los pequeños momentos que nos acercan a la alegría y a la conexión. Un encuentro, un instante de gratitud, una sonrisa sincera: también hacen parte del bienestar.</p></article>
     </div>
    </div>
   </div>
@@ -137,7 +140,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
    <div class="section-intro reveal"><span class="eyebrow">Encuentra tu propio camino</span><h2>Formas de <em>reconectar.</em></h2><p>Explora el espacio que mejor se acerque a lo que estás buscando en este momento.</p></div>
    <div class="path-grid">
     <a class="path-card reveal" data-link="catalogo" href="#"><img data-img="2026/03/recreame_esta_imagen_202603240904.jpg" alt="Herramientas botánicas" loading="lazy"><div class="path-info"><span class="eyebrow">01 · Productos</span><h3>Herramientas botánicas</h3><p>Productos naturales para acompañar tus momentos de cuidado y bienestar.</p><span class="text-link">Ver productos</span></div></a>
-    <a class="path-card reveal" data-wa="Hola, quiero información sobre las formaciones y cursos de Naturaleza Abierta" href="#" target="_blank" rel="noopener"><img data-img="2026/03/Sun_forming_smile_202603240823.jpeg" alt="Cursos y formaciones" loading="lazy"><div class="path-info"><span class="eyebrow">02 · Aprendizaje</span><h3>Cursos y formaciones</h3><p>Aprende prácticas y herramientas para cultivar tu bienestar a tu ritmo.</p><span class="text-link">Pedir información</span></div></a>
+    <a class="path-card reveal" id="cardFormaciones" data-wa="Hola, quiero información sobre las formaciones y cursos de Naturaleza Abierta" href="#" target="_blank" rel="noopener"><img data-img="2026/03/Sun_forming_smile_202603240823.jpeg" alt="Cursos y formaciones" loading="lazy"><div class="path-info"><span class="eyebrow">02 · Aprendizaje</span><h3>Cursos y formaciones</h3><p>Aprende prácticas y herramientas para cultivar tu bienestar a tu ritmo.</p><span class="text-link">Pedir información</span></div></a>
     <a class="path-card reveal" data-wa="Hola, quiero reservar una consulta o terapia en Naturaleza Abierta" href="#" target="_blank" rel="noopener"><img data-img="2026/03/Person_with_laptop_202603240838.jpeg" alt="Consultas y terapias" loading="lazy"><div class="path-info"><span class="eyebrow">03 · Acompañamiento</span><h3>Consultas y terapias</h3><p>Sesiones personalizadas y espacios de escucha para acompañarte.</p><span class="text-link">Reservar sesión</span></div></a>
     <a class="path-card reveal" href="#encuentros"><img data-img="2026/03/People_meditating_on_202603240839.jpeg" alt="Retiros y experiencias" loading="lazy"><div class="path-info"><span class="eyebrow">04 · Naturaleza</span><h3>Retiros y experiencias</h3><p>Encuentros presenciales para desconectar de la rutina y reconectar con lo esencial.</p><span class="text-link">Ver próximos encuentros</span></div></a>
    </div>
@@ -182,8 +185,8 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
  <!-- 7. MANUAL -->
  <section class="section-pad manual">
   <div class="wrap manual-grid reveal">
-   <div class="manual-images"><img data-img="2026/03/librito.jpg" alt="Manual Respirar, Sentir y Sonreír" loading="lazy"><img data-img="2026/03/libro4-scaled.png" alt="Manual de bienestar Respirar, Sentir y Sonreír" loading="lazy"></div>
-   <div class="manual-copy"><span class="eyebrow">Un primer paso, a tu ritmo</span><h2>Empieza por algo <em>sencillo.</em></h2><p>Si no sabes por dónde comenzar, el manual Respirar, Sentir y Sonreír puede ser una puerta de entrada. Conoce prácticas sencillas de respiración y presencia para incorporar pequeñas pausas a tu día.</p><a class="btn" data-link="capituloGratis" href="#">Recibe un capítulo gratis</a></div>
+   <div class="manual-foto"><img id="manualFoto" data-img="2026/03/librito.jpg" alt="Manual Respirar, Sentir y Sonreír" loading="lazy"></div>
+   <div class="manual-copy"><span class="eyebrow">Un primer paso, a tu ritmo</span><h2>Empieza por algo <em>sencillo.</em></h2><p>Si no sabes por dónde comenzar, el manual Respirar, Sentir y Sonreír puede ser una puerta de entrada. Conoce prácticas sencillas de respiración y presencia para incorporar pequeñas pausas a tu día.</p><a class="btn" id="btnCapitulo" data-link="capituloGratis" href="#">Recibe un capítulo gratis</a></div>
   </div>
  </section>
 
@@ -211,11 +214,11 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
  <!-- 11. QUÉ ESPERAR + PREGUNTAS -->
  <section class="section-pad faq-section" id="preguntas">
   <div class="wrap">
-   <div class="esperar reveal"><div><h3>Unos 50 minutos</h3><p>Cada sesión dura aproximadamente 50 minutos, solo para ti.</p></div><div><h3>Se reserva antes</h3><p>Escríbenos por WhatsApp y te ayudamos a apartar tu espacio.</p></div><div><h3>A tu ritmo</h3><p>Puedes comenzar por el capítulo gratis o por una conversación de orientación.</p></div></div>
+   <div class="esperar reveal"><div><h3>Unos 50 minutos</h3><p>Cada sesión dura aproximadamente 50 minutos, solo para ti.</p></div><div><h3>Se reserva antes</h3><p>Escríbenos por WhatsApp y te ayudamos a apartar tu espacio.</p></div><div><h3>A tu ritmo</h3><p>Puedes comenzar con una conversación de orientación, sin compromiso.</p></div></div>
    <div class="faq-layout"><div class="faq-intro"><span class="eyebrow">Estamos para orientarte</span><h2>Preguntas <em>frecuentes.</em></h2><p>Si necesitas más información, estamos a un mensaje de distancia.</p></div><div class="faq">
     <details><summary>¿Cuánto dura una sesión?</summary><p>Aproximadamente 50 minutos.</p></details>
     <details><summary>¿Cómo puedo reservar?</summary><p>Escríbenos por WhatsApp y te acompañamos con la reserva.</p></details>
-    <details><summary>¿Por dónde empiezo si no sé qué elegir?</summary><p>Puedes empezar por el capítulo gratis del manual o escribirnos para recibir orientación sin compromiso.</p></details>
+    <details><summary>¿Por dónde empiezo si no sé qué elegir?</summary><p>Puedes escribirnos y te damos orientación sin compromiso.</p></details>
     <details><summary>¿Esto reemplaza la atención médica o psicológica?</summary><p>No. Es acompañamiento de bienestar y no sustituye el diagnóstico ni el tratamiento médico o psicológico cuando los necesites.</p></details>
    </div></div>
   </div>
@@ -233,6 +236,10 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
    - Fotos: cuando las muevas a GitHub, cambia solo imgBase
      (ej. "imagenes/") y copia los archivos con el mismo nombre.
    - Distribuidores: pon distribuidoresActivo en true para encender el botón.
+   - Cursos y formaciones: pon formacionesActivo en true para encender la tarjeta 02.
+   - Capítulo gratis: pega en enlaces.capituloGratis el enlace directo al formulario
+     de WordPress y pon capituloActivo en true.
+   - Foto del manual: cambia el data-img de la imagen id="manualFoto" (sección Manual).
    - Nombres de los testimonios: se editan en el archivo testimonios.js
    - Foto de respaldo de los encuentros (si un evento no tiene imagen): fotoEvento
    ========================================================== */
@@ -240,10 +247,12 @@ const CONFIG = {
   imgBase: "https://www.naturalezaabierta.com/wp-content/uploads/",
   fotoEvento: "2026/03/People_meditating_on_202603240839.jpeg",
   distribuidoresActivo: false,
+  formacionesActivo: false,
+  capituloActivo: false,
   whatsapp: "584221482602",
   enlaces: {
     manual:         "https://www.naturalezaabierta.com/respirar-sentir-y-sonreir-naturaleza-abierta-nv/",
-    capituloGratis: "https://www.naturalezaabierta.com/respirar-sentir-y-sonreir-naturaleza-abierta-nv/",   // pon aquí el enlace del formulario del capítulo gratis
+    capituloGratis: "",   // pega aquí el enlace directo al formulario de WordPress y pon capituloActivo en true
     catalogo:       "https://catalogo.naturalezaabierta.com",
     experiencia:    "https://catalogo.naturalezaabierta.com/experiencia.html",
     referidos:      "https://referidos.naturalezaabierta.com",
@@ -271,6 +280,16 @@ document.querySelectorAll('[data-img]').forEach(i => i.src = CONFIG.imgBase + i.
 document.querySelectorAll('[data-link]').forEach(a => a.href = CONFIG.enlaces[a.dataset.link]);
 document.querySelectorAll('[data-wa]').forEach(a => a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(a.dataset.wa)}`);
 document.getElementById('anio').textContent = new Date().getFullYear();
+
+/* ---------- Enlaces en pausa: se ven, pero no llevan a ningún lado y dicen "Próximamente" ---------- */
+function pausar(el, texto){
+  if(!el) return;
+  el.removeAttribute('href'); el.removeAttribute('target'); el.removeAttribute('rel');
+  el.classList.add('pronto'); el.setAttribute('aria-disabled','true');
+  (el.querySelector('.text-link') || el).textContent = texto;
+}
+if(!CONFIG.formacionesActivo) pausar(document.getElementById('cardFormaciones'), 'Próximamente');
+if(!CONFIG.capituloActivo || !CONFIG.enlaces.capituloGratis) pausar(document.getElementById('btnCapitulo'), 'Capítulo gratis · Próximamente');
 
 /* ---------- Testimonios (3 en el inicio; el resto en /testimonios/) ---------- */
 if(window.NA_pintar) NA_pintar(document.getElementById('gridTestimonios'), 0, 3, true);
