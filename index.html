@@ -76,6 +76,14 @@ a.red:hover{transform:translateY(-2px);border-color:var(--gold)}
 .manual{background:var(--paper)}.manual-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:9vw}.manual-foto{max-width:560px}.manual-foto img{width:100%;height:auto;box-shadow:0 25px 55px #1b3a2b22;border-radius:var(--r)}.manual-copy p{font-size:1.1rem;line-height:1.9}.manual-copy .btn{margin-top:14px}
 /* Testimonios */
 .testimonios{background:var(--cream)}.testimonios-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}.testimonio-card{background:white;padding:12px;box-shadow:0 12px 35px #1b3a2b0c;border-radius:var(--r)}.testimonio-video{aspect-ratio:9/16;background:#12291f;overflow:hidden;border-radius:calc(var(--r) - 10px)}.testimonio-video iframe{width:100%;height:100%;border:0}.leyenda{text-align:center;padding:18px 8px 8px;font:500 20px var(--serif);color:var(--forest)}.testimonios-cta{text-align:center;margin-top:38px}.testimonios-cta p{max-width:650px;margin:0 auto 22px}.desliza{display:none}
+/* Programa de afiliados */
+.afiliados{background:var(--paper)}
+.pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pasos li{padding:34px 30px 36px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.paso-n{display:block;font:italic 500 2.4rem/1 var(--serif);color:var(--gold);margin-bottom:18px}
+.pasos h3{font-size:clamp(1.4rem,2vw,1.7rem);color:var(--forest);margin-bottom:10px}
+.pasos p{margin:0;font-size:16px}
+.afiliados-cta{text-align:center;margin-top:42px}
 /* Personas */
 .guides{background:var(--forest)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}.guide{display:flex;flex-direction:column;gap:26px}.guide img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:center 22%;border-radius:var(--r)}.guide h3{color:#ead5a8;margin-bottom:12px}.guide p{color:rgba(255,255,255,.78);font-size:16px;margin:0;max-width:540px}.avales{background:#fff;padding:48px 0}.avales img{width:100%}.avales .movil{display:none}
 /* FAQ y contacto */
@@ -93,7 +101,12 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
 @media(max-width:900px){.navlinks{display:none}.intro-grid,.manual-grid,.faq-layout{grid-template-columns:1fr;gap:35px}.product-feature{grid-template-columns:1fr}.product-photo{min-height:480px}.product-copy{padding:48px}.needs-grid{grid-template-columns:repeat(2,1fr)}.need:nth-child(2){border-right:0}.need:nth-child(-n+2){border-bottom:1px solid var(--line)}.guide-grid{gap:28px}.path-card{min-height:380px}.ev-vacio{grid-template-columns:1fr}.ev-vacio-foto{min-height:340px}
  /* Banner de encuentros en tablet y celular: foto completa arriba, texto abajo sobre fondo sólido (así nunca se monta sobre las letras del flyer) */
  .ev-track{align-items:flex-start}.ev-slide{flex-direction:column;align-items:stretch;min-height:0;background:var(--forest)}.ev-slide>img{position:static;width:100%;height:auto}.ev-slide:after{display:none}.ev-info{padding:28px 24px 34px;max-width:none}}
-@media(max-width:650px){:root{--r:22px}.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:48px}.guide{gap:22px}.guide img{aspect-ratio:4/5}.guide p{font-size:15px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}.ev-info{padding:24px 22px 30px}.ev-vacio-txt{padding:32px 24px}}
+@media(max-width:650px){:root{--r:22px}.wrap{width:min(100% - 36px,1240px)}.bar{min-height:72px}.marca span{font-size:11px;letter-spacing:.14em}.marca img{width:30px;height:30px}.hero{min-height:760px;height:94svh;padding:120px 0 85px;align-items:center}.hero-media video{object-position:58% center}.hero-media:after{background:linear-gradient(90deg,rgba(9,29,21,.72),rgba(9,29,21,.32)),linear-gradient(0deg,rgba(9,29,21,.5),transparent 65%)}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.hero-copy{font-size:1rem}.hero-note{right:18px;bottom:18px;font-size:8px}.section-pad{padding:78px 0}.section-intro{margin-bottom:34px}.product-photo{min-height:380px}.product-copy{padding:36px 26px}.product-foot{align-items:flex-start;flex-direction:column}.needs-grid{grid-template-columns:1fr}.need{border-right:0;border-bottom:1px solid var(--line);padding:25px 4px}.need:last-child{border-bottom:0}.path-grid{grid-template-columns:1fr}.path-card{min-height:410px}.principle-grid{grid-template-columns:1fr;gap:42px}.principle img{aspect-ratio:16/10}.testimonios-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:34px -18px 0;padding:0 18px 14px}.testimonio-card{flex:0 0 78%;scroll-snap-align:center}.desliza{display:block;text-align:center;font-size:13px}.guide-grid{grid-template-columns:1fr;gap:48px}.guide{gap:22px}.guide img{aspect-ratio:4/5}.guide p{font-size:15px}.avales{padding:28px 0}.avales .escritorio{display:none}.avales .movil{display:block}.esperar{grid-template-columns:1fr}.footer-nav{gap:14px}.panel{width:min(300px,calc(100vw - 36px))}.ev-info{padding:24px 22px 30px}
+ .pasos{grid-template-columns:1fr;gap:16px}.pasos li{padding:26px 24px 28px}.afiliados-cta .btn{width:100%}
+ /* Redes: todo centrado, 2 por fila */
+ .redes{padding:28px 0 30px}.redes-in{flex-direction:column;justify-content:center;text-align:center;gap:20px}
+ .redes-lista{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:420px;margin:0 auto}
+ .red{justify-content:center;padding:10px 12px;gap:10px}.red span{text-align:left}.ev-vacio-txt{padding:32px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -219,6 +232,19 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
   <div class="wrap"><div class="section-intro reveal"><span class="eyebrow">Voces de nuestra comunidad</span><h2>Historias que merecen <em>ser escuchadas.</em></h2><p>Conoce algunas experiencias de personas que han compartido parte de su camino con Naturaleza Abierta.</p></div>
    <div class="testimonios-grid" id="gridTestimonios"></div><p class="desliza">Desliza para conocer más experiencias →</p>
    <div class="testimonios-cta"><p>Descubre más testimonios y conoce sus vivencias con calma.</p><a class="btn" href="/testimonios/">Ver todas las experiencias</a></div>
+  </div>
+ </section>
+
+ <!-- 8b. PROGRAMA DE AFILIADOS (lleva a la página de referidos) -->
+ <section class="section-pad afiliados" id="programa">
+  <div class="wrap">
+   <div class="section-intro reveal"><span class="eyebrow">Comparte lo que te hizo bien</span><h2>Recomienda bienestar y <em>recibe una recompensa.</em></h2><p>Cuando compras un producto o participas en una experiencia, recibes tu enlace personal y herramientas listas para compartir en redes. Si alguien compra con tu enlace, ganas una comisión.</p></div>
+   <ol class="pasos reveal">
+    <li><span class="paso-n">01</span><h3>Compras o participas</h3><p>Con tu primer producto o tu primera experiencia activas tu espacio de afiliado.</p></li>
+    <li><span class="paso-n">02</span><h3>Recibes tu enlace</h3><p>Tu enlace personal y materiales listos para compartir en tus redes sociales.</p></li>
+    <li><span class="paso-n">03</span><h3>Compartes y ganas</h3><p>Cuando alguien compra con tu enlace, recibes una comisión por esa compra.</p></li>
+   </ol>
+   <div class="afiliados-cta reveal"><a class="btn" data-link="referidos" href="#">Conoce el programa</a></div>
   </div>
  </section>
 
