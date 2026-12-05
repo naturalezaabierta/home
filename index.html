@@ -30,6 +30,15 @@ header{position:absolute;top:0;left:0;right:0;z-index:50;color:white;border-bott
  .hero .hero-content.wrap.wide{width:auto;margin:0 0 0 clamp(40px,6vw,120px)}
  .hero-note{right:clamp(40px,6vw,120px)}
 }
+/* Respaldo social */
+.redes{background:var(--cream);border-bottom:1px solid var(--line);padding:30px 0}
+.redes-in{display:flex;align-items:center;justify-content:space-between;gap:20px 48px;flex-wrap:wrap}
+.redes-titulo{margin:0;font:500 clamp(1.3rem,2.2vw,1.9rem)/1.25 var(--serif);color:var(--forest)}.redes-titulo b{font-weight:600;color:var(--moss)}
+.redes-lista{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 14px}
+.red{display:flex;align-items:center;gap:12px;padding:10px 20px 10px 14px;background:#fff;border:1px solid var(--line);border-radius:99px;transition:transform .25s,border-color .25s}
+a.red:hover{transform:translateY(-2px);border-color:var(--gold)}
+.red img{width:28px;height:28px;object-fit:contain;border-radius:0}
+.red span{display:block;line-height:1.2}.red b{display:block;font:600 1.05rem var(--sans);color:var(--forest)}.red small{display:block;font-size:12px;letter-spacing:.06em;color:var(--muted)}
 /* Esencia + filosofía (un solo bloque) */
 .intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}.intro-mark{font:italic 500 clamp(2.8rem,5vw,5.4rem)/1.05 var(--serif);color:var(--forest)}.intro-copy{max-width:650px}.intro-copy p{font-size:clamp(1.08rem,1.5vw,1.22rem);line-height:1.9}.intro-copy .eyebrow{margin-bottom:22px}
 .filosofia{margin-top:clamp(70px,8vw,110px);padding-top:clamp(50px,6vw,80px);border-top:1px solid var(--line)}
@@ -100,6 +109,14 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
    <div class="hero-actions"><a class="btn" href="#caminos">Explora nuestros caminos</a><a class="btn btn-outline" href="#esencia">Conoce nuestra esencia</a></div>
   </div>
   <div class="hero-note">Respira · Siente · Sonríe</div>
+ </section>
+
+ <!-- Respaldo social: se muestra solo cuando llenas las redes en CONFIG.redes -->
+ <section class="redes oculto" id="redes" aria-label="Comunidad en redes sociales">
+  <div class="wrap wide redes-in">
+   <p class="redes-titulo" id="redesTitulo"></p>
+   <ul class="redes-lista" id="redesLista"></ul>
+  </div>
  </section>
 
  <!-- 2. ESENCIA + FILOSOFÍA (fusionadas) -->
@@ -185,7 +202,7 @@ footer{background:#10271e;color:rgba(255,255,255,.7);padding:45px 0 calc(40px + 
  <!-- 7. MANUAL -->
  <section class="section-pad manual">
   <div class="wrap manual-grid reveal">
-   <div class="manual-foto"><img id="manualFoto" data-img="2026/03/librito.jpg" alt="Manual Respirar, Sentir y Sonreír" loading="lazy"></div>
+   <div class="manual-foto"><img id="manualFoto" data-img="assets/manual-respirar-sentir-sonreir.jpg" onerror="this.onerror=null;this.src=CONFIG.imgBase+'2026/03/librito.jpg'" alt="Manual Respirar, Sentir y Sonreír: audios, ondas binaurales, pódcast y vídeos" loading="lazy" width="1254" height="1254"></div>
    <div class="manual-copy"><span class="eyebrow">Un primer paso, a tu ritmo</span><h2>Empieza por algo <em>sencillo.</em></h2><p>Si no sabes por dónde comenzar, el manual Respirar, Sentir y Sonreír puede ser una puerta de entrada. Conoce prácticas sencillas de respiración y presencia para incorporar pequeñas pausas a tu día.</p><a class="btn" id="btnCapitulo" data-link="capituloGratis" href="#">Recibe un capítulo gratis</a></div>
   </div>
  </section>
@@ -250,6 +267,15 @@ const CONFIG = {
   formacionesActivo: false,
   capituloActivo: false,
   whatsapp: "584221482602",
+  /* Redes sociales (franja bajo el hero). Llena seguidores (solo el número, ej. 98400) y url;
+     icono es el archivo del logo dentro de assets (ej. "assets/instagram.png"). La franja
+     aparece sola cuando al menos una red tiene seguidores. El total se suma automáticamente. */
+  redes: [
+    { nombre: "Instagram", seguidores: 0, url: "", icono: "" },
+    { nombre: "Facebook",  seguidores: 0, url: "", icono: "" },
+    { nombre: "TikTok",    seguidores: 0, url: "", icono: "" },
+    { nombre: "YouTube",   seguidores: 0, url: "", icono: "" }
+  ],
   enlaces: {
     manual:         "https://www.naturalezaabierta.com/respirar-sentir-y-sonreir-naturaleza-abierta-nv/",
     capituloGratis: "",   // pega aquí el enlace directo al formulario de WordPress y pon capituloActivo en true
@@ -276,10 +302,29 @@ const SUPABASE_URL = "https://tgvcvnhrwswuxgjbpvwq.supabase.co";
 const SUPABASE_KEY = "sb_publishable_EKV8OM1y96u-DV_kUPGwkg_BZuGdf4D";
 
 /* ---------- Fotos, enlaces y WhatsApp ---------- */
-document.querySelectorAll('[data-img]').forEach(i => i.src = CONFIG.imgBase + i.dataset.img);
+/* Si la ruta empieza por assets/ o http, se usa tal cual (archivo del propio sitio); si no, se le antepone imgBase (WordPress) */
+document.querySelectorAll('[data-img]').forEach(i => { const v = i.dataset.img; i.src = /^(https?:|assets\/|\/)/.test(v) ? v : CONFIG.imgBase + v; });
 document.querySelectorAll('[data-link]').forEach(a => a.href = CONFIG.enlaces[a.dataset.link]);
 document.querySelectorAll('[data-wa]').forEach(a => a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(a.dataset.wa)}`);
 document.getElementById('anio').textContent = new Date().getFullYear();
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- Respaldo social ---------- */
+(() => {
+  const redes = CONFIG.redes.filter(r => Number(r.seguidores) > 0);
+  if(!redes.length) return;
+  const total = redes.reduce((s, r) => s + Number(r.seguidores), 0);
+  const miles = Math.floor(total / 1000);
+  document.getElementById('redesTitulo').innerHTML = total >= 1000
+    ? `Más de <b>${miles.toLocaleString('es-VE')} mil</b> personas nos acompañan`
+    : `<b>${total.toLocaleString('es-VE')}</b> personas nos acompañan`;
+  document.getElementById('redesLista').innerHTML = redes.map(r => {
+    const cuerpo = `${r.icono ? `<img src="${esc(r.icono)}" alt="" loading="lazy">` : ''}<span><b>${Number(r.seguidores).toLocaleString('es-VE')}</b><small>${esc(r.nombre)}</small></span>`;
+    return r.url ? `<li><a class="red" href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="${esc(r.nombre)}: ${Number(r.seguidores).toLocaleString('es-VE')} seguidores">${cuerpo}</a></li>` : `<li><div class="red">${cuerpo}</div></li>`;
+  }).join('');
+  document.getElementById('redes').classList.remove('oculto');
+})();
 
 /* ---------- Enlaces en pausa: se ven, pero no llevan a ningún lado y dicen "Próximamente" ---------- */
 function pausar(el, texto){
@@ -323,7 +368,6 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') cerrarMenus()
    - Sin eventos publicados (o si falla la carga): se queda el mensaje fijo con foto.
    - Con eventos: un slide grande por evento (foto, nombre, lugar, fecha, cupos, precio)
      y el botón Reservar abre ese evento en el catálogo. */
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 (async () => {
   try{
     const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/fn_catalogo_publico`, {
